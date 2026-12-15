@@ -920,3 +920,77 @@ header {
   color: #6b21a8;
   background-color: #f3e8ff;
 }
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 488px;
+  background-color: #fff;
+}
+
+#footer_up {
+  width: 1280px;
+  height: 368px;
+  padding-top: 48px;
+  display: flex;
+  border-bottom: 2px solid rgba(148, 163, 184, 0.3);
+}
+
+#footer_logo {
+  display: flex;
+  align-items: flex-start;
+  width: 220px;
+}
+
+#footer_logo h1 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 35px;
+}
+
+#footer_links {
+  width: 1060px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.foote_block {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.foote_block h2 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 110%;
+  color: #94a3b8;
+  height: 42px;
+}
+
+.foote_block a {
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 400;
+  font-size: 16px;
+  height: 42px;
+  transition: color ease 0.3s;
+}
+
+#footer_down {
+  width: 1280px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#copyright p {
+  color: #0f172a;
+  font-weight: 400;
+  font-size: 16px;
+}
