@@ -668,3 +668,53 @@ header {
   position: relative;
   margin-left: 16px;
 }
+
+#container7 {
+  height: 640px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#speed {
+  width: 450px;
+  height: 280px;
+  margin-right: 80px;
+}
+
+#speed_img {
+  width: 750px;
+  height: 480px;
+  overflow: hidden;
+  position: relative;
+}
+
+#speed_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#speed h2 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 3px;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+#speed h1 {
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 110%;
+  color: #ffffff;
+  margin-bottom: 32px;
+}
+
+#speed {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 160%;
+  color: #ffffff;
+}
