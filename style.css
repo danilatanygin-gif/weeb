@@ -815,3 +815,108 @@ header {
 .user img {
   margin-right: 16px;
 }
+
+#container9 {
+  height: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border-bottom: 2px solid rgba(148, 163, 184, 0.5);
+}
+
+#design_up {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1280px;
+  height: 62px;
+  margin-bottom: 24px;
+}
+
+#design_up h1 {
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 110%;
+  color: #0f172a;
+  margin-bottom: 32px;
+}
+
+#explore {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 168px;
+  height: 48px;
+}
+
+#explore a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  color: #9333ea;
+}
+
+#design_down {
+  width: 1280px;
+  height: 374px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.design_block {
+  width: 410px;
+  height: 374px;
+}
+
+.design_block h2 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 110%;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.design_block h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 110%;
+  color: #0f172a;
+  margin-bottom: 32px;
+}
+
+.buy {
+  height: 48px;
+}
+
+.buy a {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  color: #9333ea;
+}
+
+.buy img {
+  margin-left: 16px;
+  position: relative;
+  top: 7px;
+}
+
+.design_block_img {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.design_block_img p {
+  position: absolute;
+  padding: 5px 10px;
+  border-radius: 4px;
+  top: 20px;
+  left: 20px;
+  font-weight: 400;
+  color: #6b21a8;
+  background-color: #f3e8ff;
+}
